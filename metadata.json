@@ -1,0 +1,5 @@
+{
+  "name": "Nebula 3D",
+  "description": "A web-based 3D design tool similar to Spline, featuring real-time collaborative-style editing, primitive modeling, and Gemini-powered scene generation.",
+  "requestFramePermissions": []
+}
